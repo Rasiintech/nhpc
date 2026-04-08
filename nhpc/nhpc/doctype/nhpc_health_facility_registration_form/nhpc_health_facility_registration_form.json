@@ -1,0 +1,329 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-06 09:25:37.105432",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sec_1",
+  "aip",
+  "type_of_application",
+  "health_facility_name",
+  "alternative_name",
+  "year_of_establishment",
+  "column_break_kwmj",
+  "location__address",
+  "legal_plot_number",
+  "phone_number",
+  "email",
+  "size_gross_floor_area_in_m2_",
+  "doar",
+  "name1",
+  "surname",
+  "roletitle",
+  "column_break_alqk",
+  "auth_phone",
+  "auth_email",
+  "sec_2",
+  "type_of_facility_care",
+  "level_of_care",
+  "facility_main_service",
+  "column_break_wvib",
+  "number_of_health_workers",
+  "total_number_of_facility_staff",
+  "service_available",
+  "sec_3",
+  "managing_authority",
+  "owner_of_the_facility",
+  "sec_4",
+  "t",
+  "certify",
+  "confirm",
+  "column_break_ppon",
+  "title_of_authorised_representative",
+  "authorized_representative_section",
+  "auth_re_name",
+  "date",
+  "signature",
+  "column_break_gifv",
+  "signature_by_name",
+  "hfma",
+  "hfma_nm",
+  "hfma_date",
+  "sig",
+  "column_break_abih",
+  "sig_by_nm"
+ ],
+ "fields": [
+  {
+   "fieldname": "sec_1",
+   "fieldtype": "Section Break",
+   "label": "SECTION 1 \u2013 GENERAL INFORMATION"
+  },
+  {
+   "fieldname": "aip",
+   "fieldtype": "Data",
+   "label": "AIP-R Number"
+  },
+  {
+   "fieldname": "type_of_application",
+   "fieldtype": "Data",
+   "label": "Type of Application"
+  },
+  {
+   "fieldname": "health_facility_name",
+   "fieldtype": "Data",
+   "label": "Health Facility Name"
+  },
+  {
+   "fieldname": "alternative_name",
+   "fieldtype": "Data",
+   "label": "Alternative Name"
+  },
+  {
+   "fieldname": "year_of_establishment",
+   "fieldtype": "Data",
+   "label": "Year of Establishment"
+  },
+  {
+   "fieldname": "column_break_kwmj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "location__address",
+   "fieldtype": "Data",
+   "label": "Location / Address"
+  },
+  {
+   "fieldname": "legal_plot_number",
+   "fieldtype": "Data",
+   "label": "Legal Plot Number"
+  },
+  {
+   "fieldname": "phone_number",
+   "fieldtype": "Data",
+   "label": "Phone Number"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "size_gross_floor_area_in_m2_",
+   "fieldtype": "Data",
+   "label": "Size (Gross Floor Area in m2 )"
+  },
+  {
+   "fieldname": "doar",
+   "fieldtype": "Section Break",
+   "label": "Details of Authorized Representative"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "surname",
+   "fieldtype": "Data",
+   "label": "Surname"
+  },
+  {
+   "fieldname": "roletitle",
+   "fieldtype": "Data",
+   "label": "Role/Title"
+  },
+  {
+   "fieldname": "column_break_alqk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "auth_phone",
+   "fieldtype": "Data",
+   "label": "Phone Number"
+  },
+  {
+   "fieldname": "auth_email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "sec_2",
+   "fieldtype": "Section Break",
+   "label": "SECTION 2 \u2013 FACILITY INFORMATION"
+  },
+  {
+   "fieldname": "type_of_facility_care",
+   "fieldtype": "Select",
+   "label": "Type of Facility Care",
+   "options": "\nHospital\nCommunity Health Centre\nPoly / Clinic\nDispensary\nRehabilitation Center\nImaging and Radiology Centers\nPharmacy\nDental Clinic\nDiagnosis Center\nEye Care Center\nOthers"
+  },
+  {
+   "fieldname": "level_of_care",
+   "fieldtype": "Select",
+   "label": "Level of Care",
+   "options": "\n24/7 Service\nDay Service\nOther"
+  },
+  {
+   "fieldname": "facility_main_service",
+   "fieldtype": "Select",
+   "label": "Facility Main Service",
+   "options": "\nGeneral Care\nOphthalmology\nDental Care\nDiagnosis Care\nMother and Child Care\nCardiologist\nPharmacy\nOther Specialty Healthcare"
+  },
+  {
+   "fieldname": "column_break_wvib",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "number_of_health_workers",
+   "fieldtype": "Data",
+   "label": "Number of Health Workers"
+  },
+  {
+   "fieldname": "total_number_of_facility_staff",
+   "fieldtype": "Data",
+   "label": "Total number of Facility Staff"
+  },
+  {
+   "fieldname": "service_available",
+   "fieldtype": "Select",
+   "label": "Service Available",
+   "options": "\nOut-patient only\nIn-patient only\nBoth Patient Service\nOther Service"
+  },
+  {
+   "fieldname": "sec_3",
+   "fieldtype": "Section Break",
+   "label": "SECTION 3 \u2013 FACILITY AUTHORITY"
+  },
+  {
+   "fieldname": "managing_authority",
+   "fieldtype": "Select",
+   "label": "Managing Authority",
+   "options": "\nPrivate (for-profit)\nPrivate (Not-for-profit)\nGovernment/Public Authority"
+  },
+  {
+   "fieldname": "owner_of_the_facility",
+   "fieldtype": "Select",
+   "label": "Owner of the Facility",
+   "options": "\nPrivate (for-profit)\nPrivate (Not-for-profit)\nGovernment/Public Authority"
+  },
+  {
+   "fieldname": "sec_4",
+   "fieldtype": "Section Break",
+   "label": "SECTION 4 AUTHORISED REPRESENTATIVE DECLARATION AND CONSENT"
+  },
+  {
+   "fieldname": "t",
+   "fieldtype": "Data",
+   "label": "Authorised Representative Name and Surname"
+  },
+  {
+   "default": "As Authorised Representative, I certify info is accurate; authorised by HFMA to discuss/provide; false info is an offence; may revoke.",
+   "fieldname": "certify",
+   "fieldtype": "Text",
+   "label": "hereby certify or affirm that:",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ppon",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "title_of_authorised_representative",
+   "fieldtype": "Data",
+   "label": "Title of Authorised Representative"
+  },
+  {
+   "fieldname": "authorized_representative_section",
+   "fieldtype": "Section Break",
+   "label": "Authorized Representative"
+  },
+  {
+   "fieldname": "auth_re_name",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "signature",
+   "fieldtype": "Signature",
+   "label": "Signature "
+  },
+  {
+   "fieldname": "signature_by_name",
+   "fieldtype": "Data",
+   "label": "Signature By Name"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "column_break_gifv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hfma",
+   "fieldtype": "Section Break",
+   "label": "Health Facility Managing Authority"
+  },
+  {
+   "fieldname": "hfma_nm",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "hfma_date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "sig",
+   "fieldtype": "Signature",
+   "label": "Signature"
+  },
+  {
+   "fieldname": "column_break_abih",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sig_by_nm",
+   "fieldtype": "Data",
+   "label": "Signature By Name"
+  },
+  {
+   "default": "0",
+   "fieldname": "confirm",
+   "fieldtype": "Check",
+   "label": "Confirm"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-06 11:04:34.633253",
+ "modified_by": "Administrator",
+ "module": "nhpc",
+ "name": "NHPC Health Facility Registration Form",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
